@@ -379,6 +379,7 @@
 ## Backtracking
 |  |
 | ------- |
+| [0052-n-queens-ii](https://github.com/Shantanu-245/DSA_Leetcode/tree/master/0052-n-queens-ii) |
 | [0078-subsets](https://github.com/Shantanu-245/DSA_Leetcode/tree/master/0078-subsets) |
 ## Graph Theory
 |  |
@@ -408,4 +409,8 @@
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/Shantanu-245/DSA_Leetcode/tree/master/0200-number-of-islands) |
+## Algorithm X
+|  |
+| ------- |
+| [0052-n-queens-ii](https://github.com/Shantanu-245/DSA_Leetcode/tree/master/0052-n-queens-ii) |
 <!---LeetCode Topics End-->
