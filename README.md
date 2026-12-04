@@ -101,6 +101,7 @@
 | [0876-middle-of-the-linked-list](https://github.com/Shantanu-245/DSA_Leetcode/tree/master/0876-middle-of-the-linked-list) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Shantanu-245/DSA_Leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Shantanu-245/DSA_Leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Shantanu-245/DSA_Leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Sorting
 |  |
 | ------- |
@@ -294,6 +295,7 @@
 | [1903-largest-odd-number-in-string](https://github.com/Shantanu-245/DSA_Leetcode/tree/master/1903-largest-odd-number-in-string) |
 | [2575-find-the-divisibility-array-of-a-string](https://github.com/Shantanu-245/DSA_Leetcode/tree/master/2575-find-the-divisibility-array-of-a-string) |
 | [3713-longest-balanced-substring-i](https://github.com/Shantanu-245/DSA_Leetcode/tree/master/3713-longest-balanced-substring-i) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Shantanu-245/DSA_Leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Design
 |  |
 | ------- |
