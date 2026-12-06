@@ -343,6 +343,7 @@
 ## Depth-First Search
 |  |
 | ------- |
+| [0098-validate-binary-search-tree](https://github.com/Shantanu-245/DSA_Leetcode/tree/master/0098-validate-binary-search-tree) |
 | [0200-number-of-islands](https://github.com/Shantanu-245/DSA_Leetcode/tree/master/0200-number-of-islands) |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/Shantanu-245/DSA_Leetcode/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
 ## Doubly-Linked List
@@ -424,4 +425,16 @@
 |  |
 | ------- |
 | [0052-n-queens-ii](https://github.com/Shantanu-245/DSA_Leetcode/tree/master/0052-n-queens-ii) |
+## Tree
+|  |
+| ------- |
+| [0098-validate-binary-search-tree](https://github.com/Shantanu-245/DSA_Leetcode/tree/master/0098-validate-binary-search-tree) |
+## Binary Search Tree
+|  |
+| ------- |
+| [0098-validate-binary-search-tree](https://github.com/Shantanu-245/DSA_Leetcode/tree/master/0098-validate-binary-search-tree) |
+## Binary Tree
+|  |
+| ------- |
+| [0098-validate-binary-search-tree](https://github.com/Shantanu-245/DSA_Leetcode/tree/master/0098-validate-binary-search-tree) |
 <!---LeetCode Topics End-->
