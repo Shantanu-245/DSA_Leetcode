@@ -183,6 +183,7 @@
 | ------- |
 | [0048-rotate-image](https://github.com/Shantanu-245/DSA_Leetcode/tree/master/0048-rotate-image) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Shantanu-245/DSA_Leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0672-bulb-switcher-ii](https://github.com/Shantanu-245/DSA_Leetcode/tree/master/0672-bulb-switcher-ii) |
 | [0836-rectangle-overlap](https://github.com/Shantanu-245/DSA_Leetcode/tree/master/0836-rectangle-overlap) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Shantanu-245/DSA_Leetcode/tree/master/1352-product-of-the-last-k-numbers) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/Shantanu-245/DSA_Leetcode/tree/master/1588-sum-of-all-odd-length-subarrays) |
@@ -349,6 +350,7 @@
 | [0100-same-tree](https://github.com/Shantanu-245/DSA_Leetcode/tree/master/0100-same-tree) |
 | [0200-number-of-islands](https://github.com/Shantanu-245/DSA_Leetcode/tree/master/0200-number-of-islands) |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/Shantanu-245/DSA_Leetcode/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
+| [0672-bulb-switcher-ii](https://github.com/Shantanu-245/DSA_Leetcode/tree/master/0672-bulb-switcher-ii) |
 ## Doubly-Linked List
 |  |
 | ------- |
@@ -361,6 +363,7 @@
 |  |
 | ------- |
 | [0078-subsets](https://github.com/Shantanu-245/DSA_Leetcode/tree/master/0078-subsets) |
+| [0672-bulb-switcher-ii](https://github.com/Shantanu-245/DSA_Leetcode/tree/master/0672-bulb-switcher-ii) |
 | [1310-xor-queries-of-a-subarray](https://github.com/Shantanu-245/DSA_Leetcode/tree/master/1310-xor-queries-of-a-subarray) |
 ## Sliding Window
 |  |
@@ -421,6 +424,7 @@
 | ------- |
 | [0100-same-tree](https://github.com/Shantanu-245/DSA_Leetcode/tree/master/0100-same-tree) |
 | [0200-number-of-islands](https://github.com/Shantanu-245/DSA_Leetcode/tree/master/0200-number-of-islands) |
+| [0672-bulb-switcher-ii](https://github.com/Shantanu-245/DSA_Leetcode/tree/master/0672-bulb-switcher-ii) |
 ## Union-Find
 |  |
 | ------- |
