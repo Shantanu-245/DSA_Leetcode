@@ -61,6 +61,7 @@
 | [2090-k-radius-subarray-averages](https://github.com/Shantanu-245/DSA_Leetcode/tree/master/2090-k-radius-subarray-averages) |
 | [2100-find-good-days-to-rob-the-bank](https://github.com/Shantanu-245/DSA_Leetcode/tree/master/2100-find-good-days-to-rob-the-bank) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Shantanu-245/DSA_Leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
+| [2255-count-prefixes-of-a-given-string](https://github.com/Shantanu-245/DSA_Leetcode/tree/master/2255-count-prefixes-of-a-given-string) |
 | [2256-minimum-average-difference](https://github.com/Shantanu-245/DSA_Leetcode/tree/master/2256-minimum-average-difference) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Shantanu-245/DSA_Leetcode/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2574-left-and-right-sum-differences](https://github.com/Shantanu-245/DSA_Leetcode/tree/master/2574-left-and-right-sum-differences) |
@@ -302,6 +303,7 @@
 | [1143-longest-common-subsequence](https://github.com/Shantanu-245/DSA_Leetcode/tree/master/1143-longest-common-subsequence) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/Shantanu-245/DSA_Leetcode/tree/master/1781-sum-of-beauty-of-all-substrings) |
 | [1903-largest-odd-number-in-string](https://github.com/Shantanu-245/DSA_Leetcode/tree/master/1903-largest-odd-number-in-string) |
+| [2255-count-prefixes-of-a-given-string](https://github.com/Shantanu-245/DSA_Leetcode/tree/master/2255-count-prefixes-of-a-given-string) |
 | [2575-find-the-divisibility-array-of-a-string](https://github.com/Shantanu-245/DSA_Leetcode/tree/master/2575-find-the-divisibility-array-of-a-string) |
 | [3713-longest-balanced-substring-i](https://github.com/Shantanu-245/DSA_Leetcode/tree/master/3713-longest-balanced-substring-i) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Shantanu-245/DSA_Leetcode/tree/master/3884-first-matching-character-from-both-ends) |
