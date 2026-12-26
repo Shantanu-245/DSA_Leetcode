@@ -33,6 +33,7 @@
 | [0217-contains-duplicate](https://github.com/Shantanu-245/DSA_Leetcode/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/Shantanu-245/DSA_Leetcode/tree/master/0229-majority-element-ii) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Shantanu-245/DSA_Leetcode/tree/master/0240-search-a-2d-matrix-ii) |
+| [0268-missing-number](https://github.com/Shantanu-245/DSA_Leetcode/tree/master/0268-missing-number) |
 | [0303-range-sum-query-immutable](https://github.com/Shantanu-245/DSA_Leetcode/tree/master/0303-range-sum-query-immutable) |
 | [0304-range-sum-query-2d-immutable](https://github.com/Shantanu-245/DSA_Leetcode/tree/master/0304-range-sum-query-2d-immutable) |
 | [0410-split-array-largest-sum](https://github.com/Shantanu-245/DSA_Leetcode/tree/master/0410-split-array-largest-sum) |
@@ -86,6 +87,7 @@
 | [0169-majority-element](https://github.com/Shantanu-245/DSA_Leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Shantanu-245/DSA_Leetcode/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/Shantanu-245/DSA_Leetcode/tree/master/0229-majority-element-ii) |
+| [0268-missing-number](https://github.com/Shantanu-245/DSA_Leetcode/tree/master/0268-missing-number) |
 | [0525-contiguous-array](https://github.com/Shantanu-245/DSA_Leetcode/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/Shantanu-245/DSA_Leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/Shantanu-245/DSA_Leetcode/tree/master/0974-subarray-sums-divisible-by-k) |
@@ -120,6 +122,7 @@
 | [0169-majority-element](https://github.com/Shantanu-245/DSA_Leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Shantanu-245/DSA_Leetcode/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/Shantanu-245/DSA_Leetcode/tree/master/0229-majority-element-ii) |
+| [0268-missing-number](https://github.com/Shantanu-245/DSA_Leetcode/tree/master/0268-missing-number) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Shantanu-245/DSA_Leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Shantanu-245/DSA_Leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1833-maximum-ice-cream-bars](https://github.com/Shantanu-245/DSA_Leetcode/tree/master/1833-maximum-ice-cream-bars) |
@@ -186,6 +189,7 @@
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/Shantanu-245/DSA_Leetcode/tree/master/0048-rotate-image) |
+| [0268-missing-number](https://github.com/Shantanu-245/DSA_Leetcode/tree/master/0268-missing-number) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Shantanu-245/DSA_Leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0672-bulb-switcher-ii](https://github.com/Shantanu-245/DSA_Leetcode/tree/master/0672-bulb-switcher-ii) |
 | [0836-rectangle-overlap](https://github.com/Shantanu-245/DSA_Leetcode/tree/master/0836-rectangle-overlap) |
@@ -249,6 +253,7 @@
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/Shantanu-245/DSA_Leetcode/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
 | [0162-find-peak-element](https://github.com/Shantanu-245/DSA_Leetcode/tree/master/0162-find-peak-element) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Shantanu-245/DSA_Leetcode/tree/master/0240-search-a-2d-matrix-ii) |
+| [0268-missing-number](https://github.com/Shantanu-245/DSA_Leetcode/tree/master/0268-missing-number) |
 | [0410-split-array-largest-sum](https://github.com/Shantanu-245/DSA_Leetcode/tree/master/0410-split-array-largest-sum) |
 | [0493-reverse-pairs](https://github.com/Shantanu-245/DSA_Leetcode/tree/master/0493-reverse-pairs) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Shantanu-245/DSA_Leetcode/tree/master/0540-single-element-in-a-sorted-array) |
@@ -368,6 +373,7 @@
 |  |
 | ------- |
 | [0078-subsets](https://github.com/Shantanu-245/DSA_Leetcode/tree/master/0078-subsets) |
+| [0268-missing-number](https://github.com/Shantanu-245/DSA_Leetcode/tree/master/0268-missing-number) |
 | [0672-bulb-switcher-ii](https://github.com/Shantanu-245/DSA_Leetcode/tree/master/0672-bulb-switcher-ii) |
 | [1310-xor-queries-of-a-subarray](https://github.com/Shantanu-245/DSA_Leetcode/tree/master/1310-xor-queries-of-a-subarray) |
 ## Sliding Window
