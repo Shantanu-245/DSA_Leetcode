@@ -63,6 +63,7 @@
 | [1901-find-a-peak-element-ii](https://github.com/Shantanu-245/DSA_Leetcode/tree/master/1901-find-a-peak-element-ii) |
 | [1920-build-array-from-permutation](https://github.com/Shantanu-245/DSA_Leetcode/tree/master/1920-build-array-from-permutation) |
 | [1991-find-the-middle-index-in-array](https://github.com/Shantanu-245/DSA_Leetcode/tree/master/1991-find-the-middle-index-in-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Shantanu-245/DSA_Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2090-k-radius-subarray-averages](https://github.com/Shantanu-245/DSA_Leetcode/tree/master/2090-k-radius-subarray-averages) |
 | [2100-find-good-days-to-rob-the-bank](https://github.com/Shantanu-245/DSA_Leetcode/tree/master/2100-find-good-days-to-rob-the-bank) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Shantanu-245/DSA_Leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
@@ -98,6 +99,7 @@
 | [0560-subarray-sum-equals-k](https://github.com/Shantanu-245/DSA_Leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/Shantanu-245/DSA_Leetcode/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/Shantanu-245/DSA_Leetcode/tree/master/1781-sum-of-beauty-of-all-substrings) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Shantanu-245/DSA_Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2956-find-common-elements-between-two-arrays](https://github.com/Shantanu-245/DSA_Leetcode/tree/master/2956-find-common-elements-between-two-arrays) |
 | [2965-find-missing-and-repeated-values](https://github.com/Shantanu-245/DSA_Leetcode/tree/master/2965-find-missing-and-repeated-values) |
 | [3713-longest-balanced-substring-i](https://github.com/Shantanu-245/DSA_Leetcode/tree/master/3713-longest-balanced-substring-i) |
@@ -160,6 +162,7 @@
 | [0169-majority-element](https://github.com/Shantanu-245/DSA_Leetcode/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/Shantanu-245/DSA_Leetcode/tree/master/0229-majority-element-ii) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/Shantanu-245/DSA_Leetcode/tree/master/1781-sum-of-beauty-of-all-substrings) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Shantanu-245/DSA_Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3713-longest-balanced-substring-i](https://github.com/Shantanu-245/DSA_Leetcode/tree/master/3713-longest-balanced-substring-i) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/Shantanu-245/DSA_Leetcode/tree/master/3737-count-subarrays-with-majority-element-i) |
 ## Boyer–Moore Majority Vote Algorithm
@@ -320,6 +323,7 @@
 | [1143-longest-common-subsequence](https://github.com/Shantanu-245/DSA_Leetcode/tree/master/1143-longest-common-subsequence) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/Shantanu-245/DSA_Leetcode/tree/master/1781-sum-of-beauty-of-all-substrings) |
 | [1903-largest-odd-number-in-string](https://github.com/Shantanu-245/DSA_Leetcode/tree/master/1903-largest-odd-number-in-string) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Shantanu-245/DSA_Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2255-count-prefixes-of-a-given-string](https://github.com/Shantanu-245/DSA_Leetcode/tree/master/2255-count-prefixes-of-a-given-string) |
 | [2575-find-the-divisibility-array-of-a-string](https://github.com/Shantanu-245/DSA_Leetcode/tree/master/2575-find-the-divisibility-array-of-a-string) |
 | [3713-longest-balanced-substring-i](https://github.com/Shantanu-245/DSA_Leetcode/tree/master/3713-longest-balanced-substring-i) |
